@@ -1,0 +1,22 @@
+{
+  "name": "pi-tracker-lean",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Defer usage history reads while budgets and the footer are off.",
+  "repository": "github:QUNIXNG/pi-tracker-lean",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "scripts": {
+    "check": "node check.mjs"
+  },
+  "dependencies": {
+    "pi-tracker": "0.3.0"
+  }
+}
